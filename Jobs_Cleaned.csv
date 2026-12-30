@@ -1,0 +1,501 @@
+job_title,industry,company_size,location,ai_adoption_level,automation_risk,required_skills,annual_salary,job_type,job_growth
+Cybersecurity Analyst,Entertainment,Small,Dubai,Medium,High,UX/UI Design,111392,Remote,Growth
+Marketing Specialist,Technology,Large,Singapore,Medium,High,Marketing,93793,Full Time,Decline
+AI Researcher,Technology,Large,Singapore,Medium,High,UX/UI Design,107170,Remote,Growth
+Sales Manager,Retail,Small,Berlin,Low,High,Project Management,93028,Full Time,Growth
+Cybersecurity Analyst,Entertainment,Small,Tokyo,Low,Low,JavaScript,87753,Remote,Decline
+UX Designer,Education,Large,San Francisco,Medium,Medium,Cybersecurity,102825,Full Time,Growth
+HR Manager,Finance,Medium,Singapore,Low,High,Sales,102066,Remote,Growth
+Cybersecurity Analyst,Technology,Small,Dubai,Medium,Low,Machine Learning,86607,Remote,Decline
+AI Researcher,Retail,Large,London,High,Low,JavaScript,75016,Full Time,Stable
+Sales Manager,Entertainment,Medium,Singapore,High,Low,Cybersecurity,96835,Remote,Decline
+Marketing Specialist,Finance,Small,London,High,High,Python,91567,Remote,Growth
+AI Researcher,Entertainment,Medium,Singapore,Medium,High,UX/UI Design,78903,Full Time,Growth
+AI Researcher,Transportation,Large,San Francisco,High,Medium,Python,73152,Remote,Growth
+HR Manager,Retail,Small,Paris,Low,High,Cybersecurity,98210,Remote,Decline
+Product Manager,Finance,Medium,Singapore,High,High,JavaScript,101002,Remote,Growth
+Sales Manager,Telecommunications,Small,Dubai,High,Low,UX/UI Design,82799,Full Time,Growth
+Software Engineer,Manufacturing,Medium,Singapore,High,Medium,Machine Learning,78401,Full Time,Decline
+AI Researcher,Manufacturing,Large,Tokyo,Low,High,Project Management,73395,Full Time,Stable
+Product Manager,Finance,Large,San Francisco,Medium,High,UX/UI Design,97645,Remote,Stable
+Software Engineer,Entertainment,Small,Dubai,Low,Low,UX/UI Design,73920,Remote,Growth
+Sales Manager,Retail,Medium,Sydney,Medium,Low,JavaScript,134823,Remote,Decline
+Data Scientist,Manufacturing,Small,Dubai,Medium,High,JavaScript,81794,Remote,Growth
+UX Designer,Retail,Small,Tokyo,High,Medium,Cybersecurity,41496,Full Time,Decline
+Product Manager,Manufacturing,Medium,Paris,Medium,Medium,Data Analysis,89397,Remote,Decline
+Operations Manager,Transportation,Medium,San Francisco,Low,Low,UX/UI Design,88539,Remote,Stable
+Data Scientist,Entertainment,Medium,Sydney,Low,Low,Sales,112234,Remote,Stable
+UX Designer,Transportation,Large,Tokyo,Medium,High,UX/UI Design,95763,Full Time,Decline
+HR Manager,Manufacturing,Small,Tokyo,High,Low,Cybersecurity,73323,Remote,Growth
+Cybersecurity Analyst,Telecommunications,Small,New York,High,High,Marketing,84272,Remote,Stable
+Marketing Specialist,Telecommunications,Large,San Francisco,Low,Medium,Python,96548,Remote,Growth
+Operations Manager,Transportation,Medium,Dubai,High,Medium,Project Management,46706,Remote,Stable
+HR Manager,Telecommunications,Large,London,Medium,High,Data Analysis,116772,Remote,Stable
+Sales Manager,Manufacturing,Large,Paris,Medium,Low,Machine Learning,73377,Full Time,Growth
+HR Manager,Finance,Large,London,Low,Medium,Machine Learning,118341,Remote,Stable
+Cybersecurity Analyst,Transportation,Small,Dubai,Medium,Low,Machine Learning,97849,Remote,Stable
+Sales Manager,Healthcare,Large,Dubai,Low,Medium,JavaScript,102592,Remote,Growth
+Operations Manager,Entertainment,Small,San Francisco,Medium,High,Machine Learning,112988,Remote,Stable
+Cybersecurity Analyst,Telecommunications,Small,Dubai,Low,High,Project Management,101463,Remote,Stable
+Software Engineer,Telecommunications,Small,New York,High,High,Python,103458,Remote,Stable
+Marketing Specialist,Technology,Medium,Sydney,Medium,Medium,Machine Learning,86712,Remote,Growth
+Operations Manager,Education,Small,Dubai,Medium,Low,UX/UI Design,97443,Remote,Decline
+Software Engineer,Transportation,Small,London,Low,Low,UX/UI Design,78250,Remote,Growth
+UX Designer,Energy,Medium,Dubai,Low,Low,JavaScript,83132,Remote,Decline
+Operations Manager,Telecommunications,Small,New York,Medium,Medium,Project Management,129294,Full Time,Stable
+UX Designer,Entertainment,Large,Singapore,Low,Medium,Python,73836,Full Time,Decline
+Sales Manager,Healthcare,Large,Singapore,Medium,Medium,Data Analysis,93086,Full Time,Growth
+Software Engineer,Telecommunications,Small,Tokyo,High,Medium,Cybersecurity,92269,Full Time,Growth
+Marketing Specialist,Healthcare,Medium,Paris,Low,Medium,Python,83785,Remote,Stable
+Cybersecurity Analyst,Manufacturing,Large,Berlin,Medium,Low,Cybersecurity,100288,Full Time,Decline
+AI Researcher,Manufacturing,Medium,Sydney,High,Medium,Marketing,101794,Full Time,Stable
+HR Manager,Education,Medium,Toronto,High,Medium,Cybersecurity,71484,Remote,Stable
+Data Scientist,Finance,Large,Tokyo,Medium,Low,Sales,92027,Full Time,Growth
+Marketing Specialist,Energy,Medium,Paris,Low,Medium,UX/UI Design,68353,Full Time,Decline
+Software Engineer,Technology,Large,Singapore,Medium,Low,Project Management,105771,Remote,Decline
+AI Researcher,Education,Medium,London,High,Low,Communication,93530,Remote,Decline
+Marketing Specialist,Retail,Large,Toronto,Medium,High,JavaScript,91647,Remote,Decline
+Software Engineer,Technology,Small,Paris,Low,High,Sales,103181,Full Time,Stable
+Product Manager,Transportation,Large,Paris,High,High,Cybersecurity,84490,Full Time,Stable
+Product Manager,Entertainment,Large,Tokyo,Medium,High,Machine Learning,108280,Remote,Growth
+UX Designer,Retail,Large,Toronto,Low,Medium,Project Management,71031,Remote,Stable
+Marketing Specialist,Retail,Large,San Francisco,High,High,Sales,118238,Full Time,Stable
+Product Manager,Education,Medium,Berlin,Low,Low,JavaScript,78982,Remote,Growth
+Software Engineer,Finance,Small,San Francisco,High,Medium,UX/UI Design,56076,Full Time,Growth
+UX Designer,Education,Large,Toronto,Medium,High,Project Management,83429,Remote,Growth
+Software Engineer,Transportation,Medium,San Francisco,Low,Low,JavaScript,81161,Remote,Stable
+UX Designer,Telecommunications,Small,New York,High,Medium,Marketing,83279,Full Time,Stable
+Marketing Specialist,Telecommunications,Small,Singapore,Low,Medium,Marketing,94633,Remote,Growth
+AI Researcher,Finance,Small,New York,Low,High,JavaScript,111957,Remote,Growth
+Cybersecurity Analyst,Transportation,Small,Dubai,Medium,Medium,Sales,86166,Remote,Growth
+Operations Manager,Finance,Large,San Francisco,Low,Low,Project Management,76168,Full Time,Stable
+AI Researcher,Healthcare,Large,Dubai,High,Medium,Sales,67469,Remote,Stable
+Sales Manager,Telecommunications,Medium,London,High,Low,Data Analysis,80636,Remote,Decline
+Software Engineer,Retail,Medium,Sydney,High,Medium,Cybersecurity,52244,Remote,Stable
+Sales Manager,Energy,Medium,London,High,High,Data Analysis,75497,Remote,Stable
+AI Researcher,Entertainment,Small,Toronto,Medium,Low,Marketing,114881,Remote,Stable
+UX Designer,Transportation,Small,Paris,Low,Medium,UX/UI Design,73533,Remote,Growth
+Operations Manager,Technology,Large,Singapore,Medium,Medium,Python,102574,Full Time,Stable
+Operations Manager,Finance,Small,San Francisco,Low,Medium,Cybersecurity,65470,Full Time,Growth
+Data Scientist,Entertainment,Small,Tokyo,Low,Low,Marketing,125422,Remote,Decline
+Operations Manager,Technology,Small,Sydney,Low,Low,Sales,126752,Full Time,Decline
+Cybersecurity Analyst,Entertainment,Medium,Berlin,Medium,Low,Sales,101820,Full Time,Growth
+Operations Manager,Energy,Medium,Berlin,Low,High,Sales,129825,Remote,Growth
+AI Researcher,Technology,Large,Berlin,Medium,High,UX/UI Design,97116,Full Time,Growth
+Data Scientist,Education,Small,San Francisco,High,Low,Data Analysis,105370,Full Time,Stable
+AI Researcher,Manufacturing,Small,Berlin,High,Medium,Python,115239,Full Time,Decline
+AI Researcher,Education,Large,New York,Low,High,Sales,93594,Full Time,Growth
+HR Manager,Telecommunications,Small,Sydney,Medium,Low,Communication,58952,Full Time,Stable
+Data Scientist,Manufacturing,Small,New York,High,Medium,Cybersecurity,105779,Full Time,Decline
+AI Researcher,Education,Medium,Paris,Medium,High,Project Management,80563,Full Time,Stable
+HR Manager,Manufacturing,Large,Sydney,Medium,Medium,Communication,82049,Full Time,Decline
+HR Manager,Manufacturing,Large,New York,Low,Medium,Python,95958,Remote,Stable
+Data Scientist,Retail,Large,Sydney,High,Medium,UX/UI Design,101326,Remote,Decline
+Sales Manager,Finance,Large,Paris,Low,Medium,Python,93003,Full Time,Decline
+UX Designer,Finance,Medium,Dubai,Low,High,Project Management,102715,Full Time,Stable
+Cybersecurity Analyst,Retail,Medium,San Francisco,High,High,Cybersecurity,75863,Remote,Growth
+UX Designer,Entertainment,Small,San Francisco,High,High,Project Management,89146,Full Time,Decline
+Operations Manager,Healthcare,Small,Berlin,Medium,Low,JavaScript,106982,Full Time,Growth
+Cybersecurity Analyst,Entertainment,Small,London,High,High,Cybersecurity,125456,Remote,Stable
+Operations Manager,Technology,Small,Berlin,Medium,Medium,Python,132529,Remote,Growth
+AI Researcher,Technology,Medium,Toronto,Medium,High,Sales,98660,Remote,Growth
+Software Engineer,Manufacturing,Large,New York,Medium,Medium,Python,106800,Full Time,Growth
+Data Scientist,Education,Medium,Sydney,High,Low,Python,129632,Full Time,Growth
+Cybersecurity Analyst,Education,Small,London,Low,Medium,Cybersecurity,76583,Remote,Growth
+Cybersecurity Analyst,Finance,Medium,Paris,Medium,Medium,JavaScript,102594,Remote,Decline
+AI Researcher,Transportation,Large,Toronto,Low,Medium,Python,105367,Full Time,Decline
+Sales Manager,Entertainment,Large,Paris,Low,Low,Communication,118957,Remote,Decline
+HR Manager,Telecommunications,Medium,San Francisco,High,High,Marketing,67257,Full Time,Stable
+AI Researcher,Energy,Medium,San Francisco,Low,High,Machine Learning,71212,Full Time,Growth
+Product Manager,Education,Medium,Berlin,Low,Low,Machine Learning,90428,Remote,Decline
+HR Manager,Energy,Small,New York,High,Medium,Python,97555,Remote,Stable
+Data Scientist,Manufacturing,Medium,London,Medium,High,Communication,112457,Full Time,Decline
+HR Manager,Energy,Medium,Singapore,Low,Low,Sales,100351,Remote,Decline
+Sales Manager,Telecommunications,Medium,Toronto,High,High,UX/UI Design,86972,Remote,Growth
+HR Manager,Retail,Large,Toronto,Low,Low,UX/UI Design,98329,Remote,Stable
+Data Scientist,Telecommunications,Large,Berlin,Low,Medium,Cybersecurity,96021,Remote,Growth
+Sales Manager,Energy,Small,San Francisco,Medium,High,Machine Learning,124900,Full Time,Growth
+UX Designer,Telecommunications,Small,Berlin,Low,Low,Python,93313,Full Time,Decline
+Cybersecurity Analyst,Healthcare,Large,Sydney,High,High,UX/UI Design,82338,Full Time,Growth
+Cybersecurity Analyst,Manufacturing,Large,London,Low,High,Python,98992,Full Time,Stable
+Operations Manager,Entertainment,Large,New York,Medium,High,Cybersecurity,93970,Remote,Growth
+UX Designer,Retail,Medium,Dubai,Medium,High,Machine Learning,58580,Remote,Growth
+UX Designer,Education,Medium,Tokyo,High,Low,Project Management,89687,Full Time,Growth
+HR Manager,Technology,Large,Tokyo,Medium,Medium,Marketing,87985,Full Time,Decline
+Cybersecurity Analyst,Entertainment,Medium,Berlin,Low,Low,Marketing,79123,Remote,Stable
+Data Scientist,Technology,Medium,Sydney,Medium,Low,UX/UI Design,110712,Full Time,Decline
+Marketing Specialist,Manufacturing,Small,London,High,Low,Marketing,74286,Full Time,Decline
+Marketing Specialist,Retail,Large,Singapore,Medium,Medium,Project Management,99112,Remote,Decline
+Sales Manager,Finance,Large,Tokyo,Medium,High,Python,87043,Full Time,Decline
+Cybersecurity Analyst,Education,Medium,London,Medium,High,Cybersecurity,92154,Remote,Decline
+Cybersecurity Analyst,Healthcare,Large,New York,High,High,Project Management,98236,Remote,Stable
+Marketing Specialist,Finance,Small,Paris,Medium,Medium,Cybersecurity,63849,Full Time,Growth
+Cybersecurity Analyst,Manufacturing,Small,Sydney,Medium,High,Cybersecurity,93833,Remote,Decline
+HR Manager,Entertainment,Small,San Francisco,Low,Medium,Machine Learning,135779,Full Time,Decline
+Product Manager,Healthcare,Large,London,High,High,Python,58865,Remote,Stable
+Software Engineer,Telecommunications,Large,New York,Medium,High,Communication,88848,Full Time,Stable
+UX Designer,Energy,Large,Singapore,High,Low,Marketing,112465,Full Time,Growth
+Operations Manager,Healthcare,Large,Dubai,Medium,Medium,Communication,96032,Full Time,Stable
+Sales Manager,Manufacturing,Large,San Francisco,Medium,Low,Machine Learning,103759,Remote,Growth
+Product Manager,Transportation,Small,Dubai,Medium,Low,Cybersecurity,42487,Remote,Decline
+Marketing Specialist,Energy,Medium,Singapore,Low,Low,UX/UI Design,101965,Full Time,Decline
+UX Designer,Technology,Small,New York,Low,Medium,Marketing,74766,Remote,Growth
+Cybersecurity Analyst,Education,Large,Tokyo,Low,Medium,Marketing,96198,Full Time,Stable
+Operations Manager,Technology,Small,Dubai,High,High,Python,89411,Full Time,Growth
+Cybersecurity Analyst,Healthcare,Large,San Francisco,High,Low,JavaScript,135567,Remote,Stable
+Data Scientist,Technology,Large,Berlin,Low,High,Data Analysis,100934,Full Time,Decline
+Data Scientist,Manufacturing,Small,Toronto,High,Low,Data Analysis,87748,Remote,Stable
+Operations Manager,Telecommunications,Large,London,Medium,Medium,Data Analysis,59806,Full Time,Growth
+Operations Manager,Entertainment,Medium,Tokyo,Medium,Medium,JavaScript,92423,Remote,Growth
+Marketing Specialist,Education,Large,Dubai,Medium,Medium,Python,106465,Full Time,Decline
+Operations Manager,Technology,Medium,Paris,Low,Low,JavaScript,88389,Full Time,Stable
+HR Manager,Technology,Medium,London,High,Medium,Data Analysis,79887,Remote,Stable
+Cybersecurity Analyst,Healthcare,Large,Berlin,Low,Low,Machine Learning,78548,Full Time,Stable
+Product Manager,Entertainment,Small,Singapore,High,High,Project Management,100703,Full Time,Decline
+AI Researcher,Finance,Medium,Toronto,Medium,Low,Cybersecurity,105188,Remote,Stable
+Operations Manager,Technology,Small,New York,Low,High,JavaScript,117224,Full Time,Growth
+Sales Manager,Manufacturing,Medium,Berlin,High,Low,Python,70100,Remote,Stable
+Data Scientist,Transportation,Large,Berlin,High,High,Python,100520,Full Time,Decline
+HR Manager,Education,Large,Singapore,Medium,Medium,Communication,87566,Remote,Stable
+UX Designer,Technology,Medium,Sydney,Low,High,Project Management,88155,Full Time,Stable
+AI Researcher,Manufacturing,Large,Singapore,Low,Medium,UX/UI Design,98037,Full Time,Growth
+Product Manager,Manufacturing,Medium,Sydney,Low,Medium,Marketing,98153,Full Time,Stable
+AI Researcher,Education,Large,Sydney,Medium,High,Data Analysis,100575,Remote,Growth
+Operations Manager,Finance,Small,Tokyo,Low,Low,UX/UI Design,68851,Remote,Growth
+Marketing Specialist,Manufacturing,Large,Tokyo,Medium,Low,Communication,75004,Remote,Decline
+Data Scientist,Transportation,Small,San Francisco,Medium,Low,Data Analysis,119717,Remote,Growth
+Data Scientist,Manufacturing,Large,Dubai,Medium,Low,Project Management,85589,Full Time,Growth
+UX Designer,Manufacturing,Small,Dubai,High,Low,Communication,96120,Full Time,Decline
+Marketing Specialist,Manufacturing,Large,New York,Low,Medium,Data Analysis,111093,Remote,Growth
+Cybersecurity Analyst,Telecommunications,Small,Dubai,Low,Low,Project Management,99269,Remote,Decline
+Software Engineer,Telecommunications,Medium,Tokyo,Medium,Medium,Sales,100930,Remote,Stable
+HR Manager,Finance,Medium,San Francisco,Medium,Medium,UX/UI Design,107892,Full Time,Decline
+Data Scientist,Technology,Small,San Francisco,Low,Medium,UX/UI Design,47667,Remote,Growth
+Sales Manager,Manufacturing,Large,Sydney,Medium,High,Marketing,80201,Remote,Decline
+Data Scientist,Entertainment,Small,Singapore,Low,High,Project Management,99372,Full Time,Growth
+AI Researcher,Technology,Large,New York,High,Medium,JavaScript,117753,Full Time,Stable
+Data Scientist,Finance,Medium,Sydney,Medium,High,Sales,91322,Remote,Decline
+Data Scientist,Retail,Large,Singapore,Low,Low,Machine Learning,73106,Full Time,Stable
+Software Engineer,Technology,Medium,Dubai,Medium,Low,Data Analysis,73638,Remote,Growth
+Software Engineer,Technology,Large,Sydney,Low,Medium,Sales,107677,Full Time,Growth
+Product Manager,Energy,Large,London,Low,Low,Project Management,85645,Remote,Stable
+Cybersecurity Analyst,Healthcare,Large,Dubai,Medium,Medium,Cybersecurity,89856,Remote,Decline
+Sales Manager,Energy,Small,Singapore,High,Medium,Data Analysis,102301,Remote,Decline
+Data Scientist,Transportation,Small,New York,Low,Low,Python,31970,Remote,Growth
+Data Scientist,Telecommunications,Medium,Singapore,Low,High,UX/UI Design,130007,Full Time,Stable
+HR Manager,Telecommunications,Medium,Sydney,Low,Low,Project Management,75379,Full Time,Stable
+Software Engineer,Healthcare,Small,Sydney,High,Low,Python,94839,Full Time,Decline
+Sales Manager,Education,Medium,Berlin,High,Medium,Marketing,55906,Full Time,Decline
+UX Designer,Education,Small,New York,Medium,Medium,Communication,81549,Remote,Decline
+Product Manager,Finance,Large,Paris,High,Medium,Machine Learning,114894,Remote,Stable
+Cybersecurity Analyst,Healthcare,Medium,Dubai,Medium,Medium,Machine Learning,51677,Full Time,Decline
+Marketing Specialist,Technology,Medium,San Francisco,Medium,High,Python,112524,Full Time,Decline
+Cybersecurity Analyst,Education,Small,New York,High,High,UX/UI Design,84526,Full Time,Growth
+AI Researcher,Manufacturing,Medium,San Francisco,Medium,High,Marketing,99743,Full Time,Decline
+Data Scientist,Entertainment,Medium,New York,High,Medium,Cybersecurity,103150,Full Time,Decline
+Product Manager,Technology,Large,New York,Medium,Medium,UX/UI Design,98828,Remote,Stable
+AI Researcher,Transportation,Medium,Singapore,High,Medium,Sales,72701,Remote,Stable
+Sales Manager,Manufacturing,Large,New York,High,High,Machine Learning,82709,Remote,Growth
+Marketing Specialist,Manufacturing,Small,Berlin,Medium,Medium,Sales,60769,Full Time,Decline
+Software Engineer,Healthcare,Medium,Paris,Low,Low,Data Analysis,99836,Full Time,Growth
+Product Manager,Finance,Large,Sydney,Medium,Low,JavaScript,124041,Full Time,Stable
+Product Manager,Transportation,Small,Toronto,High,Medium,Project Management,53511,Full Time,Growth
+Data Scientist,Education,Medium,San Francisco,Low,Low,Marketing,74767,Remote,Stable
+Operations Manager,Healthcare,Small,Sydney,Medium,Low,UX/UI Design,86364,Remote,Growth
+Product Manager,Education,Medium,Toronto,Medium,High,Machine Learning,93467,Full Time,Growth
+HR Manager,Healthcare,Small,Paris,Medium,Medium,Sales,107584,Remote,Decline
+Marketing Specialist,Healthcare,Small,Paris,Low,Medium,Communication,86956,Remote,Growth
+Marketing Specialist,Healthcare,Large,San Francisco,High,High,Data Analysis,83681,Full Time,Decline
+HR Manager,Finance,Small,San Francisco,Medium,Low,Project Management,112063,Full Time,Decline
+UX Designer,Healthcare,Medium,Paris,Medium,Low,Project Management,103240,Full Time,Decline
+HR Manager,Retail,Medium,Toronto,Medium,Medium,UX/UI Design,100780,Full Time,Decline
+HR Manager,Entertainment,Large,New York,Medium,Low,Marketing,92250,Full Time,Growth
+Marketing Specialist,Education,Medium,Dubai,Medium,High,Cybersecurity,109663,Full Time,Stable
+Cybersecurity Analyst,Technology,Medium,London,High,High,Communication,76874,Remote,Stable
+Marketing Specialist,Energy,Medium,Sydney,High,Medium,UX/UI Design,74146,Remote,Stable
+Operations Manager,Transportation,Small,Singapore,Medium,High,Sales,104922,Full Time,Growth
+Data Scientist,Telecommunications,Small,Sydney,Low,High,JavaScript,57499,Remote,Decline
+AI Researcher,Finance,Medium,Singapore,High,Medium,Python,91844,Full Time,Stable
+Cybersecurity Analyst,Technology,Large,Toronto,Low,High,Cybersecurity,83669,Full Time,Growth
+Software Engineer,Manufacturing,Small,Singapore,High,High,Marketing,61885,Full Time,Decline
+AI Researcher,Retail,Large,San Francisco,Medium,High,Data Analysis,71375,Full Time,Stable
+Data Scientist,Telecommunications,Medium,Dubai,High,Low,Cybersecurity,87820,Remote,Decline
+Operations Manager,Energy,Medium,Dubai,Medium,Medium,Machine Learning,110679,Full Time,Stable
+Operations Manager,Technology,Small,San Francisco,High,Medium,Marketing,76941,Remote,Stable
+Software Engineer,Telecommunications,Medium,Berlin,Medium,Medium,JavaScript,114268,Full Time,Stable
+Cybersecurity Analyst,Technology,Small,Toronto,Medium,Low,Machine Learning,91264,Full Time,Decline
+UX Designer,Retail,Medium,Berlin,Medium,Low,Cybersecurity,116208,Full Time,Growth
+HR Manager,Energy,Medium,Berlin,Medium,Medium,Python,77910,Remote,Decline
+Cybersecurity Analyst,Manufacturing,Small,Sydney,Low,Low,Python,89024,Full Time,Stable
+UX Designer,Healthcare,Small,Paris,Medium,Medium,JavaScript,97370,Full Time,Decline
+Operations Manager,Education,Small,Sydney,Low,Low,Project Management,86410,Full Time,Growth
+Marketing Specialist,Manufacturing,Medium,Paris,Low,High,Communication,109060,Remote,Decline
+Data Scientist,Healthcare,Medium,London,Medium,High,Data Analysis,45849,Remote,Growth
+Software Engineer,Finance,Large,Singapore,Low,Medium,Project Management,138448,Remote,Growth
+Data Scientist,Entertainment,Small,Paris,High,Low,Python,107155,Full Time,Decline
+Sales Manager,Transportation,Medium,San Francisco,Medium,Low,Python,86529,Remote,Stable
+Sales Manager,Transportation,Medium,Sydney,Low,High,Sales,78954,Full Time,Growth
+Cybersecurity Analyst,Education,Small,Toronto,Medium,High,Machine Learning,72672,Remote,Decline
+Operations Manager,Energy,Large,Singapore,Medium,Low,Cybersecurity,102912,Remote,Growth
+Operations Manager,Retail,Small,London,Medium,Low,Data Analysis,109900,Full Time,Stable
+HR Manager,Energy,Large,Paris,Low,Low,JavaScript,86749,Remote,Decline
+HR Manager,Retail,Medium,London,High,Low,Cybersecurity,112140,Full Time,Decline
+HR Manager,Energy,Large,Toronto,High,Low,Sales,71855,Full Time,Decline
+Marketing Specialist,Entertainment,Medium,Berlin,Low,Low,Python,68324,Remote,Stable
+AI Researcher,Finance,Small,Dubai,Medium,Medium,JavaScript,126267,Full Time,Growth
+Product Manager,Finance,Small,Toronto,Low,Low,Python,101822,Full Time,Decline
+AI Researcher,Healthcare,Small,Tokyo,Low,High,Data Analysis,117937,Remote,Growth
+Data Scientist,Telecommunications,Large,Toronto,Low,Medium,Machine Learning,72921,Remote,Growth
+AI Researcher,Finance,Medium,London,Medium,Low,Cybersecurity,71529,Full Time,Stable
+Marketing Specialist,Finance,Small,San Francisco,Low,High,Cybersecurity,82828,Remote,Decline
+Data Scientist,Manufacturing,Small,Sydney,Medium,Medium,Project Management,73519,Full Time,Growth
+AI Researcher,Manufacturing,Medium,San Francisco,Low,High,JavaScript,104107,Full Time,Decline
+Marketing Specialist,Healthcare,Small,London,High,Low,Communication,74977,Remote,Decline
+Product Manager,Telecommunications,Medium,Sydney,Low,Low,Sales,66567,Remote,Stable
+AI Researcher,Education,Medium,Tokyo,Low,Low,Communication,92840,Remote,Decline
+Marketing Specialist,Manufacturing,Medium,Dubai,High,Low,Project Management,64200,Remote,Decline
+HR Manager,Education,Medium,Singapore,Medium,Medium,Data Analysis,54011,Full Time,Growth
+Operations Manager,Technology,Medium,London,Medium,Medium,Sales,92665,Full Time,Stable
+HR Manager,Manufacturing,Large,Paris,Low,High,Machine Learning,55016,Remote,Decline
+Operations Manager,Entertainment,Small,London,High,Low,Communication,105506,Remote,Growth
+Software Engineer,Telecommunications,Large,London,Medium,High,Machine Learning,62093,Full Time,Stable
+Software Engineer,Healthcare,Small,Sydney,Low,Medium,Communication,45187,Full Time,Stable
+Software Engineer,Technology,Large,New York,High,Low,Machine Learning,84124,Full Time,Growth
+Product Manager,Telecommunications,Medium,Toronto,Medium,Low,Communication,92892,Full Time,Growth
+HR Manager,Entertainment,Small,New York,Medium,Medium,Machine Learning,99830,Remote,Growth
+Operations Manager,Telecommunications,Small,Tokyo,High,Medium,Project Management,93440,Full Time,Growth
+Marketing Specialist,Entertainment,Large,Paris,High,Medium,Marketing,68814,Full Time,Growth
+Data Scientist,Entertainment,Large,Dubai,High,Medium,Sales,104261,Remote,Decline
+Marketing Specialist,Education,Small,Berlin,High,Medium,JavaScript,109203,Full Time,Decline
+Data Scientist,Energy,Large,Tokyo,Low,Low,Data Analysis,65885,Full Time,Stable
+Sales Manager,Technology,Large,Berlin,High,Medium,UX/UI Design,86380,Remote,Decline
+Marketing Specialist,Telecommunications,Large,Berlin,Medium,Low,Python,84511,Remote,Decline
+AI Researcher,Retail,Medium,Dubai,Medium,Low,JavaScript,94408,Remote,Decline
+AI Researcher,Technology,Medium,San Francisco,Low,Medium,Python,85902,Full Time,Growth
+Cybersecurity Analyst,Energy,Large,New York,Medium,Medium,Sales,88642,Full Time,Stable
+HR Manager,Technology,Large,London,Medium,Low,JavaScript,102836,Remote,Stable
+Data Scientist,Finance,Medium,Singapore,High,Medium,Machine Learning,67723,Remote,Stable
+Data Scientist,Retail,Medium,Berlin,Medium,Medium,Machine Learning,104747,Full Time,Stable
+HR Manager,Energy,Small,Paris,Low,Medium,UX/UI Design,112823,Remote,Decline
+Product Manager,Education,Small,Tokyo,High,High,Python,122683,Remote,Decline
+Cybersecurity Analyst,Telecommunications,Medium,San Francisco,High,Low,Data Analysis,47133,Remote,Growth
+Product Manager,Transportation,Large,Berlin,Low,High,Sales,86342,Full Time,Stable
+Product Manager,Energy,Large,San Francisco,High,Medium,Machine Learning,50698,Full Time,Decline
+Product Manager,Healthcare,Large,San Francisco,High,High,Marketing,41299,Full Time,Decline
+HR Manager,Telecommunications,Large,Berlin,Low,Medium,Project Management,92882,Full Time,Growth
+Product Manager,Energy,Small,Sydney,High,High,Project Management,82017,Full Time,Growth
+AI Researcher,Finance,Medium,Toronto,Low,Medium,Communication,95997,Full Time,Growth
+Software Engineer,Transportation,Large,Paris,Low,High,Data Analysis,99723,Remote,Decline
+Sales Manager,Finance,Small,London,Medium,High,Project Management,114958,Full Time,Decline
+Data Scientist,Transportation,Large,London,Medium,High,Communication,91078,Full Time,Growth
+Data Scientist,Healthcare,Medium,Paris,High,Low,Python,148467,Remote,Stable
+Sales Manager,Telecommunications,Small,Sydney,High,High,Machine Learning,96128,Full Time,Growth
+HR Manager,Education,Medium,London,Low,Low,Machine Learning,126850,Full Time,Growth
+Marketing Specialist,Finance,Medium,San Francisco,High,Medium,Marketing,43343,Remote,Growth
+HR Manager,Finance,Small,Dubai,Low,High,JavaScript,116995,Remote,Growth
+Data Scientist,Entertainment,Small,Tokyo,Low,Medium,Project Management,86385,Remote,Decline
+Data Scientist,Transportation,Small,New York,High,Medium,Python,51033,Full Time,Stable
+Sales Manager,Manufacturing,Small,London,Low,High,Cybersecurity,98411,Remote,Growth
+Product Manager,Telecommunications,Small,Paris,Medium,Low,Project Management,83941,Full Time,Stable
+HR Manager,Transportation,Small,Dubai,High,High,Data Analysis,101601,Full Time,Stable
+Operations Manager,Entertainment,Small,Berlin,Medium,Medium,JavaScript,110222,Full Time,Stable
+Sales Manager,Technology,Large,Toronto,High,Medium,Project Management,60217,Full Time,Growth
+AI Researcher,Transportation,Medium,Paris,Low,High,Python,110298,Remote,Decline
+Data Scientist,Education,Small,San Francisco,High,Low,Project Management,90130,Remote,Growth
+Sales Manager,Telecommunications,Large,Toronto,Medium,Low,Data Analysis,117057,Full Time,Stable
+HR Manager,Entertainment,Large,Tokyo,Low,Medium,Cybersecurity,85897,Remote,Stable
+Data Scientist,Technology,Large,Tokyo,High,Medium,Sales,80592,Full Time,Decline
+Marketing Specialist,Retail,Medium,Sydney,High,Low,UX/UI Design,90541,Full Time,Growth
+Sales Manager,Entertainment,Small,Singapore,High,High,Cybersecurity,92037,Full Time,Stable
+Cybersecurity Analyst,Retail,Large,Sydney,Medium,Medium,Communication,76744,Remote,Decline
+Data Scientist,Telecommunications,Medium,Dubai,Medium,Low,Project Management,80074,Full Time,Stable
+HR Manager,Finance,Medium,Toronto,High,Medium,Machine Learning,65462,Full Time,Decline
+Software Engineer,Entertainment,Medium,Singapore,Low,High,Marketing,81307,Remote,Decline
+Operations Manager,Healthcare,Large,Berlin,Low,Low,Machine Learning,103526,Remote,Growth
+UX Designer,Retail,Small,San Francisco,Medium,Medium,Cybersecurity,87253,Remote,Stable
+Product Manager,Education,Large,Toronto,Low,High,Machine Learning,110181,Remote,Growth
+UX Designer,Healthcare,Large,Sydney,Medium,Medium,Python,86291,Full Time,Stable
+HR Manager,Energy,Small,New York,High,High,Machine Learning,61370,Remote,Growth
+AI Researcher,Energy,Small,Singapore,Medium,High,JavaScript,101945,Full Time,Stable
+AI Researcher,Technology,Small,Singapore,Medium,Low,Sales,76528,Remote,Growth
+Software Engineer,Finance,Medium,San Francisco,High,High,Project Management,85333,Remote,Decline
+Product Manager,Telecommunications,Small,London,Low,Medium,Machine Learning,114751,Remote,Stable
+Cybersecurity Analyst,Entertainment,Large,Tokyo,Medium,High,Data Analysis,66783,Remote,Stable
+Software Engineer,Manufacturing,Small,Tokyo,Medium,High,Sales,93295,Remote,Decline
+UX Designer,Education,Large,New York,High,Low,Sales,89190,Remote,Growth
+Software Engineer,Retail,Medium,Dubai,Low,High,Machine Learning,104019,Full Time,Stable
+UX Designer,Telecommunications,Large,Dubai,Medium,High,Sales,107103,Remote,Stable
+Data Scientist,Healthcare,Large,Berlin,High,Medium,Marketing,95277,Remote,Growth
+AI Researcher,Energy,Small,Toronto,Medium,Low,Machine Learning,82793,Remote,Decline
+Data Scientist,Education,Small,Paris,High,Low,Python,99467,Remote,Growth
+Operations Manager,Manufacturing,Large,London,Low,Low,Cybersecurity,116713,Full Time,Growth
+Product Manager,Entertainment,Small,Sydney,Low,High,JavaScript,89454,Remote,Growth
+Cybersecurity Analyst,Technology,Medium,Paris,Low,Low,UX/UI Design,84655,Remote,Stable
+UX Designer,Manufacturing,Medium,Paris,Low,High,Communication,97763,Remote,Decline
+Cybersecurity Analyst,Education,Small,Singapore,Medium,High,Sales,90775,Remote,Decline
+UX Designer,Manufacturing,Medium,New York,Medium,Medium,Python,63246,Full Time,Growth
+HR Manager,Education,Small,Tokyo,Low,Medium,Project Management,94787,Remote,Stable
+Software Engineer,Education,Large,Berlin,Low,Medium,Project Management,63065,Full Time,Growth
+Operations Manager,Transportation,Large,Dubai,Low,Medium,Communication,97490,Remote,Stable
+AI Researcher,Retail,Medium,New York,Medium,Medium,JavaScript,74057,Full Time,Stable
+UX Designer,Energy,Small,Singapore,Low,High,Sales,90737,Full Time,Stable
+Cybersecurity Analyst,Transportation,Small,Sydney,Low,High,Marketing,97812,Remote,Stable
+Operations Manager,Entertainment,Medium,Berlin,Low,Low,Communication,139078,Remote,Decline
+Marketing Specialist,Transportation,Large,Singapore,High,High,JavaScript,104855,Full Time,Stable
+Marketing Specialist,Finance,Medium,Tokyo,Low,High,Sales,117296,Full Time,Stable
+Data Scientist,Finance,Large,Tokyo,High,Medium,Python,127435,Remote,Growth
+AI Researcher,Energy,Small,Tokyo,High,High,Cybersecurity,99785,Full Time,Growth
+HR Manager,Manufacturing,Large,New York,Low,Medium,Marketing,95714,Full Time,Decline
+Cybersecurity Analyst,Retail,Medium,New York,High,Low,UX/UI Design,68666,Full Time,Growth
+Software Engineer,Energy,Small,Dubai,Low,Low,Project Management,87667,Remote,Stable
+Software Engineer,Education,Medium,Dubai,Medium,High,Data Analysis,75538,Full Time,Growth
+Cybersecurity Analyst,Healthcare,Medium,Sydney,Medium,Low,Python,81979,Full Time,Decline
+Product Manager,Retail,Large,Berlin,Medium,High,Project Management,127413,Full Time,Growth
+HR Manager,Retail,Medium,San Francisco,Medium,Low,Machine Learning,92292,Remote,Growth
+Operations Manager,Education,Large,San Francisco,High,Medium,Data Analysis,72482,Remote,Decline
+UX Designer,Education,Small,Singapore,Low,Medium,Project Management,117491,Full Time,Decline
+Product Manager,Technology,Large,Tokyo,Low,Medium,JavaScript,109106,Remote,Stable
+UX Designer,Energy,Small,Berlin,Low,Medium,Marketing,110153,Full Time,Growth
+UX Designer,Education,Large,Paris,Medium,High,Project Management,49877,Remote,Stable
+Product Manager,Finance,Medium,New York,Medium,Low,UX/UI Design,128973,Remote,Growth
+Data Scientist,Entertainment,Large,Toronto,Low,High,Cybersecurity,78830,Full Time,Growth
+Marketing Specialist,Healthcare,Large,London,Medium,Medium,JavaScript,105559,Remote,Stable
+UX Designer,Energy,Small,Sydney,Low,High,Python,140476,Remote,Growth
+Product Manager,Telecommunications,Medium,Tokyo,Low,Low,Python,133107,Remote,Growth
+Product Manager,Finance,Large,Tokyo,Low,High,Python,70449,Full Time,Growth
+Sales Manager,Manufacturing,Medium,Tokyo,Low,Low,Python,61110,Remote,Decline
+Data Scientist,Education,Large,New York,Low,High,Cybersecurity,118607,Remote,Stable
+AI Researcher,Telecommunications,Large,New York,Low,Low,Project Management,92841,Full Time,Decline
+Sales Manager,Education,Medium,London,Low,Low,Sales,79982,Remote,Stable
+Sales Manager,Retail,Large,Paris,Medium,Medium,Project Management,102424,Remote,Stable
+Cybersecurity Analyst,Finance,Medium,Berlin,Low,Low,Machine Learning,86742,Remote,Growth
+Marketing Specialist,Retail,Large,Tokyo,Low,Medium,Marketing,104026,Remote,Stable
+Product Manager,Technology,Small,San Francisco,Medium,Medium,Data Analysis,91340,Remote,Decline
+Marketing Specialist,Retail,Medium,Dubai,Medium,Medium,Sales,104448,Full Time,Decline
+HR Manager,Technology,Large,San Francisco,Medium,High,Sales,72109,Full Time,Decline
+Cybersecurity Analyst,Technology,Large,Singapore,Low,High,Project Management,118489,Remote,Stable
+AI Researcher,Telecommunications,Small,San Francisco,High,High,Sales,103952,Remote,Decline
+Marketing Specialist,Education,Medium,Singapore,High,High,Communication,102926,Remote,Stable
+Software Engineer,Manufacturing,Large,Toronto,Medium,Low,Communication,67647,Full Time,Decline
+UX Designer,Retail,Small,Dubai,High,Low,Machine Learning,123993,Full Time,Decline
+HR Manager,Finance,Large,San Francisco,Medium,High,Data Analysis,89726,Remote,Stable
+Data Scientist,Technology,Medium,Toronto,Low,Low,UX/UI Design,104561,Remote,Decline
+AI Researcher,Education,Large,Sydney,High,Low,Cybersecurity,83544,Full Time,Growth
+HR Manager,Healthcare,Large,Berlin,Low,Medium,Project Management,95218,Remote,Stable
+UX Designer,Energy,Large,Toronto,High,Medium,Cybersecurity,95943,Full Time,Stable
+Cybersecurity Analyst,Telecommunications,Large,Berlin,Low,Medium,UX/UI Design,33601,Full Time,Stable
+UX Designer,Manufacturing,Small,San Francisco,High,Medium,Project Management,101649,Remote,Growth
+Sales Manager,Transportation,Small,Paris,Low,Low,Project Management,129307,Full Time,Stable
+UX Designer,Telecommunications,Medium,Toronto,Low,High,Data Analysis,100796,Remote,Decline
+Sales Manager,Healthcare,Small,Dubai,High,Low,Cybersecurity,70846,Remote,Decline
+Cybersecurity Analyst,Energy,Small,San Francisco,Low,Low,Communication,102999,Remote,Decline
+Operations Manager,Healthcare,Medium,Tokyo,Low,Low,Python,111190,Remote,Stable
+Sales Manager,Retail,Small,New York,Low,Medium,Cybersecurity,100249,Remote,Decline
+Data Scientist,Technology,Small,Toronto,High,Medium,Marketing,88517,Remote,Stable
+UX Designer,Manufacturing,Medium,Dubai,High,Medium,Marketing,85157,Full Time,Decline
+UX Designer,Entertainment,Medium,Sydney,Low,High,Project Management,85074,Full Time,Growth
+Data Scientist,Technology,Medium,Tokyo,Low,Low,Python,103956,Full Time,Growth
+Software Engineer,Entertainment,Large,Sydney,High,High,JavaScript,61858,Full Time,Growth
+Product Manager,Energy,Large,San Francisco,High,Medium,UX/UI Design,82563,Remote,Growth
+Operations Manager,Education,Medium,New York,Low,High,Machine Learning,121912,Full Time,Stable
+AI Researcher,Transportation,Medium,Toronto,Low,Low,Python,122684,Full Time,Decline
+Sales Manager,Finance,Medium,Toronto,Low,Low,Machine Learning,60437,Full Time,Growth
+Data Scientist,Technology,Large,Paris,Medium,Medium,Cybersecurity,67372,Remote,Stable
+Cybersecurity Analyst,Manufacturing,Large,Paris,High,Medium,Cybersecurity,84588,Full Time,Growth
+Sales Manager,Healthcare,Small,San Francisco,Medium,High,Machine Learning,107852,Remote,Growth
+Product Manager,Manufacturing,Small,San Francisco,High,Medium,UX/UI Design,53451,Full Time,Stable
+Cybersecurity Analyst,Energy,Medium,New York,High,Medium,Python,88904,Remote,Stable
+HR Manager,Entertainment,Large,Paris,High,Low,JavaScript,80516,Remote,Decline
+UX Designer,Healthcare,Large,Dubai,High,Medium,Project Management,116519,Full Time,Decline
+HR Manager,Finance,Large,Dubai,High,Medium,Data Analysis,56462,Remote,Growth
+Sales Manager,Finance,Medium,New York,High,Low,Cybersecurity,91851,Remote,Growth
+Product Manager,Technology,Small,Dubai,High,Low,Marketing,82128,Full Time,Decline
+Operations Manager,Energy,Medium,Singapore,Medium,High,UX/UI Design,119396,Full Time,Decline
+Sales Manager,Education,Small,Berlin,Low,Medium,Data Analysis,101953,Full Time,Stable
+Data Scientist,Energy,Small,New York,Low,Low,JavaScript,78284,Remote,Decline
+Marketing Specialist,Entertainment,Medium,New York,Medium,High,Sales,107068,Remote,Decline
+Sales Manager,Manufacturing,Small,London,Medium,High,Project Management,82223,Remote,Growth
+UX Designer,Finance,Small,Tokyo,Medium,Medium,Cybersecurity,109987,Full Time,Decline
+UX Designer,Manufacturing,Large,Tokyo,Medium,Medium,Project Management,85258,Remote,Growth
+Sales Manager,Manufacturing,Small,Singapore,High,High,Data Analysis,111093,Remote,Decline
+Cybersecurity Analyst,Manufacturing,Medium,Paris,Low,Low,Project Management,98722,Remote,Stable
+Marketing Specialist,Finance,Medium,San Francisco,High,High,Sales,155210,Remote,Decline
+Data Scientist,Telecommunications,Small,San Francisco,Low,Medium,Data Analysis,88942,Remote,Decline
+Sales Manager,Retail,Large,Sydney,Low,Low,Cybersecurity,97657,Remote,Decline
+Cybersecurity Analyst,Entertainment,Large,Singapore,Medium,Low,Python,80412,Remote,Growth
+UX Designer,Telecommunications,Small,New York,High,High,Marketing,90054,Full Time,Stable
+UX Designer,Entertainment,Small,Singapore,Medium,Medium,Data Analysis,35963,Full Time,Decline
+Product Manager,Healthcare,Medium,Singapore,High,High,Communication,99312,Full Time,Growth
+Sales Manager,Energy,Small,Singapore,Low,High,Sales,116857,Remote,Stable
+Marketing Specialist,Energy,Large,Tokyo,Medium,High,Data Analysis,97933,Remote,Growth
+Software Engineer,Transportation,Small,Singapore,Medium,Low,Data Analysis,63723,Full Time,Growth
+Marketing Specialist,Energy,Medium,Berlin,Low,Low,Communication,73964,Remote,Stable
+UX Designer,Finance,Medium,San Francisco,Low,Medium,Cybersecurity,41396,Full Time,Decline
+UX Designer,Education,Medium,Sydney,Low,Medium,Data Analysis,109578,Remote,Growth
+HR Manager,Technology,Medium,Berlin,Medium,High,Marketing,69870,Remote,Growth
+UX Designer,Transportation,Medium,Sydney,High,High,Project Management,89426,Full Time,Decline
+Data Scientist,Technology,Small,London,Medium,High,Cybersecurity,86925,Full Time,Decline
+AI Researcher,Entertainment,Small,Sydney,High,Medium,Marketing,119755,Full Time,Stable
+Sales Manager,Technology,Small,San Francisco,Medium,Low,Cybersecurity,91706,Full Time,Stable
+Marketing Specialist,Technology,Small,San Francisco,Medium,Low,Marketing,106178,Full Time,Stable
+AI Researcher,Transportation,Medium,Singapore,Low,High,Sales,100929,Remote,Decline
+Cybersecurity Analyst,Healthcare,Large,Toronto,High,High,Marketing,117188,Remote,Growth
+Software Engineer,Manufacturing,Small,London,Medium,High,Machine Learning,85218,Remote,Growth
+Data Scientist,Energy,Large,New York,Medium,High,Marketing,127392,Full Time,Stable
+Marketing Specialist,Energy,Small,Dubai,Low,Medium,Python,50287,Full Time,Decline
+AI Researcher,Finance,Small,Sydney,Low,Low,Python,107149,Full Time,Growth
+Software Engineer,Transportation,Large,Toronto,High,High,UX/UI Design,72668,Full Time,Stable
+HR Manager,Finance,Medium,Singapore,Medium,Medium,Machine Learning,80145,Full Time,Growth
+Data Scientist,Education,Small,Tokyo,High,High,Machine Learning,101388,Full Time,Growth
+Data Scientist,Education,Small,New York,Medium,High,Project Management,101228,Remote,Decline
+HR Manager,Finance,Small,Paris,High,Low,Machine Learning,102129,Remote,Decline
+Sales Manager,Transportation,Large,Toronto,Low,High,Project Management,62277,Remote,Growth
+HR Manager,Finance,Medium,Tokyo,Medium,Low,UX/UI Design,118981,Remote,Stable
+Data Scientist,Energy,Large,London,High,Low,UX/UI Design,71987,Remote,Decline
+Data Scientist,Telecommunications,Large,Singapore,Low,Low,Sales,74654,Full Time,Growth
+AI Researcher,Retail,Medium,New York,Low,Medium,Python,102758,Full Time,Decline
+UX Designer,Technology,Large,New York,High,Medium,Marketing,84266,Full Time,Decline
+Software Engineer,Retail,Medium,New York,Medium,Low,Marketing,96165,Full Time,Decline
+HR Manager,Transportation,Small,London,Medium,High,Communication,46868,Full Time,Growth
+Software Engineer,Retail,Medium,Sydney,Low,Low,Communication,95686,Full Time,Stable
+HR Manager,Education,Small,Paris,Medium,High,JavaScript,94357,Remote,Stable
+Cybersecurity Analyst,Entertainment,Large,London,Medium,Low,Cybersecurity,79803,Full Time,Stable
+Data Scientist,Technology,Large,Dubai,Medium,High,Sales,48518,Full Time,Decline
+UX Designer,Manufacturing,Small,Paris,Low,Medium,JavaScript,85744,Full Time,Growth
+AI Researcher,Transportation,Large,San Francisco,High,High,JavaScript,89253,Full Time,Decline
+UX Designer,Technology,Medium,Singapore,Medium,Low,Data Analysis,82655,Remote,Stable
+UX Designer,Retail,Small,London,Low,Medium,Data Analysis,53277,Remote,Stable
+UX Designer,Education,Large,Tokyo,Low,High,JavaScript,121895,Full Time,Growth
+Software Engineer,Healthcare,Small,Paris,High,High,Machine Learning,77223,Remote,Decline
+HR Manager,Telecommunications,Medium,Dubai,Medium,High,Cybersecurity,85556,Remote,Stable
+Operations Manager,Manufacturing,Medium,San Francisco,Medium,High,Sales,41811,Full Time,Growth
+Cybersecurity Analyst,Telecommunications,Large,Sydney,High,High,JavaScript,121897,Full Time,Decline
+Marketing Specialist,Technology,Medium,Tokyo,High,Medium,Marketing,80669,Full Time,Decline
+UX Designer,Education,Small,Paris,Low,Medium,Cybersecurity,91969,Full Time,Stable
+Sales Manager,Education,Medium,Singapore,Low,Medium,Data Analysis,112415,Full Time,Stable
+Software Engineer,Retail,Small,Tokyo,High,Medium,Marketing,76474,Remote,Decline
+AI Researcher,Energy,Small,San Francisco,Medium,Low,Data Analysis,109265,Full Time,Decline
+Marketing Specialist,Retail,Medium,Tokyo,Low,Medium,Data Analysis,48773,Full Time,Stable
+Operations Manager,Energy,Large,Berlin,Low,High,Cybersecurity,101020,Full Time,Decline
+Sales Manager,Energy,Medium,Toronto,Medium,High,Data Analysis,121445,Remote,Stable
+Operations Manager,Manufacturing,Small,Sydney,Low,Medium,UX/UI Design,78392,Full Time,Decline
+Marketing Specialist,Retail,Small,San Francisco,Medium,High,Python,112378,Full Time,Stable
+UX Designer,Healthcare,Medium,Tokyo,Medium,Medium,UX/UI Design,126678,Full Time,Growth
+Sales Manager,Finance,Large,Toronto,Medium,High,Python,84903,Remote,Stable
+Operations Manager,Finance,Large,Toronto,High,Low,Communication,83249,Full Time,Stable
+AI Researcher,Retail,Small,Tokyo,High,Low,Communication,72034,Full Time,Growth
+HR Manager,Retail,Small,Singapore,High,Medium,Data Analysis,79805,Full Time,Decline
+Data Scientist,Telecommunications,Large,Berlin,Medium,Medium,Sales,73693,Remote,Growth
+HR Manager,Manufacturing,Medium,London,Medium,Medium,Sales,72018,Full Time,Stable
+Marketing Specialist,Retail,Small,Berlin,High,High,Python,113977,Full Time,Decline
+Software Engineer,Telecommunications,Small,Tokyo,Low,Medium,Marketing,74201,Full Time,Growth
+Data Scientist,Energy,Large,Sydney,Medium,Low,Cybersecurity,95170,Remote,Decline
+Cybersecurity Analyst,Education,Medium,London,Low,High,Data Analysis,90765,Full Time,Decline
+AI Researcher,Education,Large,San Francisco,Low,Medium,Cybersecurity,119962,Full Time,Growth
+Cybersecurity Analyst,Energy,Medium,Berlin,Medium,High,UX/UI Design,79937,Full Time,Decline
+Sales Manager,Transportation,Medium,Tokyo,Medium,High,Sales,97623,Remote,Growth
+Data Scientist,Telecommunications,Medium,Berlin,Low,Medium,Machine Learning,105821,Remote,Stable
+Cybersecurity Analyst,Telecommunications,Small,London,Low,High,UX/UI Design,119795,Full Time,Decline
+Cybersecurity Analyst,Energy,Large,Dubai,High,Low,UX/UI Design,79645,Remote,Stable
+Operations Manager,Healthcare,Large,Paris,High,Low,Python,77642,Remote,Stable
+HR Manager,Entertainment,Medium,Berlin,Medium,High,Project Management,68764,Remote,Decline
